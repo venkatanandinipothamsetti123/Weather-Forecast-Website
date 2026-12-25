@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherForecast App</title>
+    <link rel="stylesheet" href="styles.css" ></style>
+</head>
+<body>
+    <header class="headbox">
+        <nav>
+            <div>
+                <p style="color:white; font-size:x-large;">Weather Forecast</p>
+            </div>
+            <div style="padding-left:800px; padding-top:4px; display:flex; flex-direction:row;">
+                <form>
+                <input name="city" type="text" placeholder="search city" id="city" class="search-box">
+                <img src="images/search1.png" width="30px" height="30px" alt="search" class="sbmt">              
+                 <div class="suggestion"></div>
+            </form>
+            </div> 
+        </nav>
+    </header>
+    <main>
+    <div class="container">
+        <div class="box" >
+            <h2 id="city_name" style="text-align:center;"></h2>
+            <div style="display:flex; flex-direction:row; gap:28px;">
+            <div class="left">
+                <img id="wimg" alt="image is loading.." width="100px" height="100px" hidden>
+            </div>
+            <div class="right">
+            <p id="temp" style="font-weight: bold; font-size:xx-large;"></p>
+            <p id="condition" style="text-align:center; font-size:large;"></p>
+            
+            </div>
+            </div>
+            <p id="feels-like" style="font-size: larger; text-align: center;" > </p>
+        </div>
+        <hr>
+        <div class="weather-info">
+            <div class="block">
+                <div class="info-top"><img height="25px" width="25px" alt="wait.." id="himg" hidden>
+                <p id="humidity" style="font-size:large;"></p>
+                </div>
+                <p id="info-label" hidden>Humidity</p>
+            </div>
+            <div class="block">
+                <div class="info-top">
+                    <img height="25px" width="25px" alt="wait.." id="windimg" hidden>
+                    <p id="wind"></p>
+                </div>
+                <p id="wind-label"  hidden>Wind</p>
+            </div>
+            <div class="block">
+                <div class="info-top"><img height="32px" width="32px" alt="wait.." id="uvimg" hidden>
+                <p id="uvi" style="font-size:large;"></p>
+                </div>
+                <p id="uv-label" hidden>UV Index</p>
+            </div>            
+        </div>
+        <div id="forecast">
+            
+        </div>
+    </div>
+    </main>
+</body>
+<script src="weather_api.js"></script>
+</html>
